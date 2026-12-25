@@ -192,7 +192,7 @@ export function Mafia({ roomId, myName, mafiaCount }: Props) {
           one phone (and no server) chooses who's the wolf.
         </p>
         <p>
-          Open this link on every phone in your group — you need <strong>at least 4 players</strong>
+          Tap Invite and let your group scan the code — you need <strong>at least 4 players</strong>{" "}
           in the same room. Each player sets their name and joins the lobby; once 4+ are in, anyone
           can press <em>Deal roles</em> to start.
         </p>
